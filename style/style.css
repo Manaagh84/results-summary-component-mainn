@@ -1,0 +1,210 @@
+@font-face {
+    font-family: 'Hanken Grotesk';
+    src: url("../assets/fonts/HankenGrotesk-VariableFont_wght.ttf") format('truetype');
+}
+
+:root {
+  /* Primary */
+  --red: hsl(0, 100%, 67%);
+  --yellow: hsl(39, 100%, 56%);
+  --teal: hsl(166, 100%, 37%);
+  --blue: hsl(234, 85%, 45%);
+  /* Gradients */
+  --slate-blue: hsl(252, 100%, 67%);
+  --royal-blue: hsl(241, 81%, 54%);
+  --violet-blue: hsla(256, 72%, 46%, 1);
+  --persian-blue: hsla(241, 72%, 46%, 0);
+  /* Neutral */
+  --white: hsl(0, 0%, 100%);
+  --pale-blue: hsl(221, 100%, 96%);
+  --lavender: hsl(241, 100%, 89%);
+  --dark-blue: hsl(224, 30%, 27%);
+  /* Misc */
+  --radius: 2rem;
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Hanken Grotesk',Arial,sans-serif;
+    min-height: 100vh;
+    background: var(--pale-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+.container{
+    max-width: 740px;
+    width: 100%;
+    /* padding: 2rem; */
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction:row;
+    gap: 1rem;
+    margin: 4rem 1rem;
+   overflow: hidden;
+    height: 490px;
+}
+.Results{
+  max-width: 370px;
+  background: linear-gradient(var(--slate-blue), var(--royal-blue));
+  color: var(--white);
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem 2rem 2rem 2rem;
+  border-radius: var(--radius);
+  text-align: center;
+
+
+}
+.Results h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--lavender);
+  margin-bottom: 1.5rem;
+}
+.circle-result{
+    background: linear-gradient(var(--violet-blue), var(--persian-blue));
+    box-shadow: 0 10px 30px hsla(241, 72%, 46%, 0.25);
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.circle-result .score {
+  font-size: 3.25rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1;
+}
+
+.circle-result .of {
+  font-size: 0.95rem;
+  color: var(--lavender);
+  opacity: 0.9;
+  margin-top: 0.3rem;
+}
+.desc-result h3 {
+     margin-top: 2.5rem;
+    font-weight: 700;
+    font-size: 1.6rem;
+
+}
+
+.desc-result  p {
+  color: var(--lavender);
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  max-width: 260px;
+}
+.summary{
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 50%;
+    padding: 2.5rem 2rem;
+      background: var(--white);
+  border-radius: var(--radius);
+}
+.summary h3{
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--dark-blue);
+    margin-bottom: 0.25rem;
+}
+ul{
+  margin: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+ 
+ 
+}
+.li li{
+    list-style: none;
+    width: 100%;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    border-radius: 0.85rem;
+     font-size: 1rem;
+  font-weight: 700;
+   align-items: center;
+}
+.summary-item{
+    display: flex;
+    gap: 10px;
+}
+.bold{
+    font-weight: bolder;
+    color: var(--dark-blue);
+}
+.light{
+    color:  #9aa2b1;
+}
+.summary-item img{
+  width: 24px;
+  height: 24px;
+
+}
+.red
+{
+   color: var(--red); background: hsla(0, 100%, 67%, 0.08);
+}
+.yellow
+{
+   color: var(--yellow); background: hsla(39, 100%, 56%, 0.08);
+}
+.blue{
+   color: var(--blue); background: hsla(234, 85%, 45%, 0.08);
+}
+.green{
+   color: var(--teal); background: hsla(166, 100%, 37%, 0.08);
+}
+button{
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 2rem;
+    background-color: var(--dark-blue);
+    color: var(--white);
+    transition: background 0.2s ease, transform 0.05s ease;
+
+}
+button:hover{
+    background: linear-gradient(var(--slate-blue), var(--royal-blue));
+}
+button:active { 
+    transform: translateY(1px); }
+
+
+
+
+
+    @media screen and (max-width: 700px) {
+       .container{
+           flex-direction: column;
+           height: auto;
+       }
+       .Results{
+        max-width: 100%;
+        
+       }
+    }
